@@ -99,4 +99,4 @@ Durante o desenvolvimento deste projeto foram reforçados conceitos importantes 
 
 ## 👨‍💻 Autor
 
-Desenvolvido por **Marlon** como parte dos estudos em **React**, **Next.js** e **TypeScript**.
+Desenvolvido por **Marlin.sx** como parte dos estudos em **React**, **Next.js** e **TypeScript**.
